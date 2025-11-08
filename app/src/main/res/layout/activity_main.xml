@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:id="@+id/mainlayout"
+        android:layout_width="match_parent"
+        android:orientation="vertical"
+        app:layout_constraintEnd_toEndOf="parent"
+        tools:ignore="MissingConstraints" android:layout_height="wrap_content">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:gravity="center_vertical"
+            android:height="100dp"
+            android:textSize="36sp"
+            android:padding="12dp"
+            android:background="#00FF00"
+            android:text="@string/app_name"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:autofillHints=""
+            android:inputType="text"
+            android:padding="10dp"
+            android:textSize="24sp"
+            android:id="@+id/edit_text_id"
+            android:layout_gravity="center_vertical"
+            android:background="#cccccc"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="end"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <Button
+                android:id="@+id/deleteDigitButton"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:layout_marginTop="24dp"
+                android:background="#a1a1a1"
+                android:text="@string/delete_button_text" />
+
+            <GridLayout
+                android:layout_width="312dp"
+                android:layout_height="match_parent"
+                android:layout_gravity="center"
+                android:layout_marginTop="50dp"
+                android:alignmentMode="alignMargins"
+                android:background="#999999"
+                android:columnCount="3"
+                android:gravity="center"
+                android:rowCount="5"
+                android:useDefaultMargins="true">
+
+                <Button
+                    android:id="@+id/button1"
+                    android:layout_gravity="center"
+                    android:text="1"
+                    android:textSize="24sp"></Button>
+
+                <Button
+                    android:id="@+id/button2"
+                    android:layout_gravity="center"
+                    android:text="2"
+                    android:textSize="24sp"></Button>
+
+                <Button
+                    android:id="@+id/button3"
+                    android:layout_gravity="center"
+                    android:text="3"
+                    android:textSize="24sp"></Button>
+
+                <Button
+                    android:id="@+id/button4"
+                    android:layout_gravity="center"
+                    android:text="4"
+                    android:textSize="24sp"></Button>
+
+                <Button
+                    android:id="@+id/button5"
+                    android:layout_gravity="center"
+                    android:text="5"
+                    android:textSize="24sp"></Button>
+
+                <Button
+                    android:id="@+id/button6"
+                    android:layout_gravity="center"
+                    android:text="6"
+                    android:textSize="24sp"></Button>
+
+                <Button
+                    android:id="@+id/button7"
+                    android:layout_gravity="center"
+                    android:text="7"
+                    android:textSize="24sp"></Button>
+
+                <Button
+                    android:id="@+id/button8"
+                    android:layout_gravity="center"
+                    android:text="8"
+                    android:textSize="24sp"></Button>
+
+                <Button
+                    android:id="@+id/button9"
+                    android:layout_gravity="center"
+                    android:text="9"
+                    android:textSize="24sp"></Button>
+
+                <Button
+                    android:id="@+id/buttonStar"
+                    android:layout_gravity="center"
+                    android:text="*"
+                    android:textSize="24sp"></Button>
+
+                <Button
+                    android:id="@+id/button0"
+                    android:layout_gravity="center"
+                    android:text="0"
+                    android:textSize="24sp"></Button>
+
+                <Button
+                    android:id="@+id/buttonHashtag"
+                    android:layout_gravity="center"
+                    android:text="#"
+                    android:textSize="24sp"></Button>
+
+                <ImageButton
+                    android:id="@+id/buttonStartCall"
+                    android:layout_width="71dp"
+
+                    android:layout_height="70dp"
+                    android:layout_gravity="center"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/phone_call"
+                    android:text="#"
+                    android:textSize="24sp"></ImageButton>
+
+                <Button
+                    android:id="@+id/contactsButton"
+                    android:layout_width="71dp"
+
+                    android:layout_height="70dp"
+                    android:layout_gravity="center"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/phone_call"
+                    android:text="C"
+                    android:textSize="24sp"></Button>
+
+                <ImageButton
+                    android:id="@+id/buttonStopCall"
+                    android:layout_width="95dp"
+                    android:layout_height="88dp"
+                    android:layout_gravity="center"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/circle"
+                    android:text="Stop"
+                    android:textSize="24sp"></ImageButton>
+            </GridLayout>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/accelerometer_info"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:background="#0000FF"
+            android:textColor="@color/white"
+            android:text="Accelerometru\n"/>
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

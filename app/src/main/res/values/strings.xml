@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">PhoneDialer</string>
+    <string name="delete_button_text">Delete Me</string>
+    <string name="phone_error">No Phone Number</string>
+</resources>
